@@ -12,10 +12,18 @@
 
 ## 快速开始
 
+首先激活虚拟环境：
+
 ```bash
-.venv/bin/python -m src.aq_strategy fetch --top-n 180 --start 20220101 --end 20260513
-.venv/bin/python -m src.aq_strategy backtest --start 20230101 --end 20260513 --top-k 20 --rebalance-days 5
-.venv/bin/python -m src.aq_strategy optimize --start 20230101 --end 20260513
+source .venv/bin/activate
+```
+
+然后运行以下命令：
+
+```bash
+python -m src.aq_strategy fetch --top-n 180 --start 20220101 --end 20260513
+python -m src.aq_strategy backtest --start 20230101 --end 20260513 --top-k 20 --rebalance-days 5
+python -m src.aq_strategy optimize --start 20230101 --end 20260513
 ```
 
 输出结果会写入 `reports/` 目录。
